@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gidam Parks </title>
+
+    
+
+    <!-- nav urls -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Frijole&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Song+Myung&display=swap" rel="stylesheet">
+    <!-- nav urls -->
+
+    
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+
+
+  <!-- Phosphor Icons -->
+
+
+  <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css"
+    />
+
+
+  <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+
+
+  <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+
+
+
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- header section -->
+     <!-- || sect 1 -->
+<section class="sect1">
+  <header class="sect1__header animate animate-zoom">
+    <!-- Logo -->
+    <a href="./index.html" style="text-decoration: none;">
+      <img class="sect1__header__lgo" src="./Images/Gidam logo.avif" alt="Gidam Logo" height="60px">
+    </a>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Nav -->
+    <nav class="sect1__header-nav" id="mobileMenu">
+      <ul class="sect1__header-nav__ul">
+        <li><a href="#home" class="sect1__header-nav__ul__li__a">Home</a></li>
+        <li><a href="#about" class="sect1__header-nav__ul__li__a">About Us</a></li>
+        <li><a href="#event" class="sect1__header-nav__ul__li__a">Events & Uses</a></li>
+        <li><a href="#" class="sect1__header-nav__ul__li__a openGallery">Gallery</a></li>
+        <li><a href="#faq" class="sect1__header-nav__ul__li__a">Faq</a></li>
+        <li><a href="#contact" class="sect1__header-nav__ul__li__a">Contact</a></li>
+        <button class="sect1__header-nav__btn grn-btn openBooking">Book Your Event Now</button>
+      </ul>
+    </nav>
+  </header>
+</section>
+
+
+
+
+    <!-- Booking Modal -->
+  <div class="bk-modal" id="bookingModal">
+    <div class="modal-content wide">
+      <span class="close" id="closeBooking">&times;</span>
+
+
+      <h2>Book an Event</h2>
+      <p>Gidam Parks & Gardens</p>
+
+      <form id="bookingForm">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" required>
+
+        <label>Booking Type</label>
+        <select required id="bookingType">
+          <option value="" disabled selected>Select event type</option>
+          <option>Weddings & Receptions</option>
+          <option>Birthday Celebrations</option>
+          <option>Photoshoots</option>
+          <option>Picnics</option>
+          <option>Corporate Events</option>
+          <option>Other</option>
+        </select>
+
+        <label>Event Date</label>
+        <input type="date" id="eventDate" required>
+
+        <label>Event Time</label>
+        <input type="time" id="eventTime" required>
+
+        <p id="error" style="color: red;"></p>
+
+        <button type="submit" class="submit-btn">Submit Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Thank You Modal -->
+  <div class="modal" id="thankYouModal">
+    <div class="modal-content">
+      <h2 id="thankTitle"></h2>
+      <p id="thankMessage"></p>
+
+      <a href="#" target="_blank" class="whatsapp-btn" id="whatsappLink">
+  Proceed to WhatsApp
+</a>
+
+    </div>
+  </div>
+
+    <!-- Hero section -->
+     <!-- || sect 2 -->
+
+
+    <section class="hero sect1" id="home">
+  <div class="overlay"></div>
+
+  <div class="content">
+    <h1 class="animate">Where Nature Meets Celebration</h1>
+
+    <p class="animate animate-delay">
+      Host your dream event in Port Harcourt's most serene outdoor venue.
+      From elegant weddings to memorable birthday celebrations, Gidam
+      Parks & Gardens provides the perfect natural backdrop for your
+      special moments.
+    </p>
+
+    <div class="buttons">
+      <a href="" class="btn primary grn-btn openBooking animate animate-zoom">
+        <i class="fa-solid fa-calendar-check"></i> Book Your Event Now
+      </a>
+      <a href="tel:+2348056032730" class="btn outline animate animate-zoom">
+        <i class="fa-solid fa-phone"></i> Call Now
+      </a>
+    </div>
+
+    <div class="stats">
+      <span><i class="fa-solid fa-star"></i> 4.1/5 Rating</span>
+      <span><i class="fa-solid fa-users"></i> 218+ Happy Clients</span>
+      <span><i class="fa-solid fa-clock"></i> Open Daily from 8:00 AM</span>
+    </div>
+  </div>
+  
+</section>
+
+<!-- ABout section -->
+     <!-- || sect 3 -->
+
+<section class="abt-wrapper" id="about">
+    <div class="abt-container">
+
+      <h1 class="abt-h1 animate">Your Perfect Event Venue in Port Harcourt</h1>
+      <p class="abt-subtitle animate animate-left">
+        Experience the tranquility of nature combined with professional event hosting at our beautifully
+        maintained gardens along Airport Road, Rukpokwu.
+      </p>
+
+      <div class="abt-cards">
+
+        <div class="abt-card card">
+          <div class="abt-icon"><i class="ph-fill ph-heart"></i></div>
+          <h3>Weddings & Receptions</h3>
+          <p>
+            Create unforgettable memories with elegant outdoor wedding ceremonies and receptions surrounded by lush greenery.
+          </p>
+        </div>
+
+        <div class="abt-card card">
+          <div class="abt-icon"><i class="ph-fill ph-cake"></i></div>
+          <h3>Birthday Celebrations</h3>
+          <p>
+            Make every birthday special with our spacious grounds perfect for intimate gatherings or grand celebrations.
+          </p>
+        </div>
+
+        <div class="abt-card card">
+          <div class="abt-icon"><i class="ph-fill ph-camera"></i></div>
+          <h3>Photoshoots</h3>
+          <p>
+            Capture stunning photos in our picturesque gardens – the ideal backdrop for pre-wedding, family, or professional shoots.
+          </p>
+        </div>
+
+        <div class="abt-card card">
+          <div class="abt-icon"><i class="ph-fill ph-cheers"></i></div>
+          <h3>Corporate Events</h3>
+          <p>
+            Host team building activities, company picnics, and professional gatherings in a refreshing outdoor environment.
+          </p>
+        </div>
+
+        <div class="abt-card card">
+          <div class="abt-icon"><i class="ph-fill ph-clover"></i></div>
+          <h3>Picnics & Relaxation</h3>
+          <p>
+            Escape the city noise and enjoy peaceful picnics with family and friends in our calm, green spaces.
+          </p>
+        </div>
+
+        <div class="abt-card card">
+          <div class="abt-icon"><i class="ph-fill ph-music-notes"></i></div>
+          <h3>Special Occasions</h3>
+          <p>
+            From anniversaries to cultural ceremonies, our versatile venue adapts to make your special day perfect.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="abt-btn-wrap">
+        <a href="#" class="abt-btn grn-btn openBooking">Explore All Event Options →</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- EVent  section -->
+     <!-- || sect 4 -->
+
+
+  <section class="evnt" id="event">
+    <div class="evnt-cnt">
+      <div class="evnt-cnt__img animate animate-right">
+        <img src="./images/image 1.png" class="img-style img-id card" alt="">
+        <img src="./images/image 2.png" class="img-style card" alt="">
+        <img src="./images/image 3.png" class="img-style img-iv img-if card" alt="">
+        <img src="./images/image 4.png"5 class="img-style img-ih card" alt="">
+
+      </div>
+      <div class="evnt-cnt__uses">
+
+
+  <div class="evnt-cnt__uses animate animate-left">
+  <h2 class="evnt-title  animate">
+    A Natural Paradise for Every Celebration
+  </h2>
+
+  <p class="evnt-desc">
+    Nestled along Airport Road and Rumuodomaya Road in Rupokwu,
+    Gidam Parks & Gardens offers a serene escape from the bustling city.
+    Our beautifully landscaped gardens provide the perfect setting for
+    creating lasting memories.
+  </p>
+
+  <div class="evnt-features">
+    <div class="feature">
+      <span class="check">✓</span>
+      <div>
+        <h4>Well-Maintained Gardens</h4>
+        <p>
+          Lush greenery and carefully manicured landscapes that provide
+          a stunning natural backdrop.
+        </p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <span class="check">✓</span>
+      <div>
+        <h4>Spacious Event Areas</h4>
+        <p>
+          Flexible spaces that accommodate both intimate gatherings
+          and large celebrations.
+        </p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <span class="check">✓</span>
+      <div>
+        <h4>Convenient Location</h4>
+        <p>
+          Easy to find along major roads in Port Harcourt with ample
+          parking space.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="evnt-btn grn-btn openGallery">
+    View Full Gallery <i class="ph ph-images"></i>
+  </a>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POPUP -->
+  <div class="modal animate animate-zoom" id="galleryModal">
+    <div class="slider">
+      <span class="close" id="closeGallery">×</span>
+
+      <img src="https://www.nairaland.com/attachments/5869490_img20170814wa0009_jpeg1132813241678da54fb4cb2fa9c7a372" class="slide active">  
+      <img src="https://www.nairaland.com/attachments/5869489_img20170814wa0007_jpegf22fd3303a96187a103690884df2243f" class="slide"> 
+      <img src="https://www.nairaland.com/attachments/5869491_img20170814wa0012_jpeg5fae3d332c9943d8c1485aa80d319b1b" class="slide"> 
+      <img src="https://www.nairaland.com/attachments/5869492_img20170814wa0014_jpeg3192b6e634f86eaedf233cd08ec429a4" class="slide"> 
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQipLEMWWQJPBN9S3QqrHVa9wEeXxqLae6ACw&s" class="slide"> 
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5zw6iCqO5gVR63VpPvYSbmya5g3VOoDFPig&s" class="slide"> 
+
+      <button class="prev">❮</button>
+      <button class="next">❯</button>
+    </div>
+  </div>
+
+
+
+  <!-- || sect 4 -->
+
+
+  <section>
+    <div class="trst-ctn">
+      <div class="trst-ctn__items">
+        <h1 class="animate">Why Choose Gidam Parks & <br> Gardens?</h1>
+        <p class="animate animate-left">Trusted by over 200 clients for creating unforgettable moments in Port Harcourt's premier<br> outdoor venue.</p>
+      </div>
+
+      <div class="trst-ctn-rsns">
+        <div class="rsn-items card">
+          <img src="./Images/tree.png" alt="Natural beaty" class="rsn">
+          <h3 class="rsn">Natural Beauty</h3>
+          <p class="rsn">Experience the tranquility of professionally maintained gardens and green spaces.</p>
+        </div>
+          
+        <div class="rsn-items card">
+          <img src="./Images/security.png" alt="safety" class="rsn">
+          <h3 class="rsn">Safe & Secure</h3>
+          <p class="rsn">Enjoy peace of mind with our secure premises and professional staff.</p>
+        </div>
+
+        <div class="rsn-items card">
+          <img src="./Images/monetary value.png" alt="monetary value" class="rsn">
+          <h3 class="rsn">Affordable Rates</h3>
+          <p class="rsn">Premium venue experience at competitive prices that fit your budget.</p>
+        </div>
+
+        <div class="rsn-items card">
+          <img src="./Images/support.png" alt="monetary value" class="rsn">
+          <h3 class="rsn">Dedicated Support</h3>
+          <p class="rsn" class="rsn">Our team is committed to making your event planning smooth and stress-free.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+<!-- || sect 5 -->
+
+<div class="gidam-stats">
+  <div class="gidam-stat card">
+    <h2>218+</h2>
+    <p>Happy Clients</p>
+  </div>
+
+  <div class="gidam-stat card">
+    <h2>4.1/5</h2>
+    <p>Google Rating</p>
+  </div>
+
+  <div class="gidam-stat card">
+    <h2>Daily</h2>
+    <p>Open from 8:00 AM - 6pm</p>
+  </div>
+</div>
+
+
+
+<!-- Testimonial Section -->
+<section style="background-color: #e6f2e6; padding-top: 50px;" class="animate" id="Testimonial1">
+  <h2 style="display: flex; justify-content: center; align-items: center; font-size: 40px; text-transform: uppercase; text-align: center;" class="animate">What Our Guest says</h2>
+  <div class="testimonial-section">
+    
+  <div class="testimonial-card">
+    <img src="./Images/john Doe.png" alt="Person 1" class="testimonial-img">
+    <h3 class="testimonial-name">John Doe</h3>
+    <p class="testimonial-text">
+      "Gidam Parks is amazing! The services are top-notch, and the staff is incredibly friendly."
+    </p>
+  </div>
+
+  <div class="testimonial-card card">
+    <img src="./Images/jane smith.png" alt="Person 2" class="testimonial-img">
+    <h3 class="testimonial-name">Jane Smith</h3>
+    <p class="testimonial-text">
+      "A wonderful experience! The park is well-maintained and perfect for family outings."
+    </p>
+  </div>
+
+  <div class="testimonial-card card">
+    <img src="./Images/chiamaka.png" alt="Person 2" class="testimonial-img">
+    <h3 class="testimonial-name">Chiamaka</h3>
+    <p class="testimonial-text">
+      "Perfect spot to relax and have fun. Highly recommend visiting!"
+    </p>
+  </div>
+
+  <div class="testimonial-card card">
+    <img src="./Images/olamide.png" alt="Person 2" class="testimonial-img">
+    <h3 class="testimonial-name">Olamide</h3>
+    <p class="testimonial-text card">
+      "A wonderful experience! The staff are friendly and the park is beautiful."
+    </p>
+  </div>
+
+  </div>
+  
+  
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="faq animate" id="faq">
+  <h1 class="faq-title">Frequently Asked Questions</h1>
+  <p class="faq-subtitle animate delay-2">
+    Find quick answers to common questions about Gidam Parks, bookings, and visits.
+  </p>
+
+<div class="faq-container">
+
+  <div class="faq-item animate delay-2">
+    <div class="faq-question">What is Gidam Parks all about?</div>
+    <div class="faq-answer">
+      <p>
+        Gidam Parks is all about creating a relaxing and fun environment where families, friends, and groups can enjoy quality time together. It’s a place designed for leisure, celebrations, and memorable outdoor experiences.
+      </p>
+
+    </div>
+  </div>
+
+  <div class="faq-item animate delay-2">
+    <div class="faq-question">Where is Gidam Parks located?</div>
+    <div class="faq-answer">
+      <p>
+        Gidam Parks is located at <strong>Along Airport Road & Rumuodomaya Road, Rukpokwu, Port Harcourt, Rivers State, Nigeria.</strong> The park is easily accessible and well-known within the area.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item animate delay-2">
+    <div class="faq-question">How do I book a visit or event at Gidam Parks?</div>
+    <div class="faq-answer">
+      <p>
+        To book a visit or event, simply click the <strong>Book Event</strong> button on our website or contact us directly via WhatsApp. Our team will guide you through available dates, packages, and arrangements.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item animate delay-2">
+    <div class="faq-question">How do payments work at Gidam Parks?</div>
+    <div class="faq-answer">
+      <p>
+        All payments are handled directly through <strong>WhatsApp communication</strong>. This allows proper discussion, negotiation, and confirmation with our team before any payment is made.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item animate delay-2">
+    <div class="faq-question">Are there discounts or group packages?</div>
+    <div class="faq-answer">
+      <p>
+        Yes, we offer special pricing for group visits and selected events. Discount availability depends on the type of booking and number of guests, which can be discussed with our team on WhatsApp.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+  <!-- contact -->
+  <section class="contact animate animate-zoom" id="contact">
+    <div class="contact-cnt">
+      <h1 class="animate">Ready to Create Unforgettable<br> Memories?</h1>
+      <p class="animate animate-left">Book your event at Gidam Parks & Gardens today and experience Port Harcourt's most beautiful<br> outdoor venue. Our team is ready to help you plan the perfect celebration.</p>
+
+      <div class="contact-btn">
+        <div class="buttons ">
+      <a href="" class="btn book-btn openBooking">
+        <i class="fa-solid fa-calendar-check"></i> Book Your Visit
+      </a>
+      <div style="position: relative; display: inline-block;">
+  <a href="tel:+2348056032730" class="btn call-btn" id="copyButton">
+    <i class="fa-solid fa-phone"></i> +234 805 603 2730
+  </a>
+  <div id="copyMessage">Copied!</div>
+</div>
+    </div>
+      </div>
+      
+
+      <div class="free-consultation">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Free consultation available</span>
+      </div>
+
+      <div class="info-container">
+
+        <div class="info-card card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Visit Us</h3>
+          <p>
+            Along Airport Road & Rumuodomaya Road, Rukpokwu, Port Harcourt, Rivers State, Nigeria
+          </p>
+        </div>
+
+        <div class="info-card card">
+          <i class="fa-solid info-clk fa-clock"></i>
+          <h3>Opening Hours</h3>
+          <p>Daily from 8:00 AM - 6pm</p>
+        </div>
+
+        <div class="info-card card">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Get in Touch</h3>
+          <p>Call us for bookings and inquiries</p>
+          <i class="fa-solid fa-phone"></i>
+          +234 805 603 2730
+        </div>
+
+      </div>
+
+
+    </div>
+    
+  </section>
+
+
+  
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo & Description -->
+    <div class="footer-box">
+      <div class="logo animate">
+        <!-- <i class="fa-solid fa-leaf"></i>
+        <span>GIDAM</span> -->
+
+        <a href="" style="text-decoration: none;">
+            <img src="./Images/Gidam logo.avif" alt="" height="60px">
+          </a>
+      </div>
+      <p class="animate">
+        Port Harcourt's premier outdoor venue for weddings, celebrations,
+        and memorable events. Where nature meets celebration.
+      </p>
+
+      <div class="socials">
+        <a href="#" class=" card"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class=" card"><i class="fab fa-instagram"></i></a>
+        <a href="#" class=" card"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li class="card"><a href="#">› Home</a></li>
+        <li class=" card"><a href="#">› About Us</a></li>
+        <li class=" card"><a href="#">› Events & Uses</a></li>
+        <li class=" card"><a href="#">› Gallery</a></li>
+        <li class=" card"><a href="#">› Reviews</a></li>
+        <li class=" card"><a href="#">› Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-box">
+      <h3>Our Services</h3>
+      <ul class="services">
+        <li class=" card"><i class="fa-solid fa-heart"></i> Wedding Venues</li>
+        <li class=" card"><i class="fa-solid fa-cake-candles"></i> Birthday Parties</li>
+        <li class=" card"><i class="fa-solid fa-camera"></i> Photoshoots</li>
+        <li class=" card"><i class="fa-solid fa-briefcase"></i> Corporate Events</li>
+        <li class=" card"><i class="fa-solid fa-tree"></i> Picnics</li>
+        <li class=" card"><i class="fa-solid fa-music"></i> Special Occasions</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <ul class="fcontact">
+        <li class="card">
+          <i class="fa-solid fa-location-dot"></i>
+          Airport Road & Rumuodomaya Road, 
+
+          <pre>
+      Rupokwu, Port Harcourt, Rivers State.
+          </pre>
+          
+        </li>
+        <li class="card">
+          <i class="fa-solid fa-phone"></i>
+          +234 805 603 2730
+        </li>
+        <li class="card">
+          <i class="fa-solid fa-clock"></i>
+          Daily from 8:00 AM
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Gidam Parks & Gardens. All rights reserved.</p>
+    <span><i class="fa-solid fa-star"></i> Rated 4.1/5 by 218+ clients</span>
+  </div>
+</footer>
+
+<h1></h1>
+    
+</body>
+</html>
