@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gidam Parks </title>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 
     <!-- <link rel="icon" type="image/png" href="/images/favicon-v2.png"> -->
 
@@ -102,6 +103,9 @@
       <p>Gidam Parks & Gardens</p>
 
       <form id="bookingForm">
+        <label>Email</label>
+<input type="email" id="email" required>
+
         <label>Name</label>
         <input type="text" id="name" required>
 
@@ -650,8 +654,37 @@
     <span><i class="fa-solid fa-star"></i> Rated 4.1/5 by 218+ clients</span>
   </div>
 </footer>
+<script>
+  // Initialize EmailJS
+  emailjs.init("qekG4dIQuBHzOlM9t");
 
-<h1></h1>
+  // Correct form
+  document
+    .getElementById("bookingForm")
+    .addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      emailjs
+        .send("service_bltu9no", "template_pfmlbs5", {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          phone: document.getElementById("phone").value,
+          booking_type: document.getElementById("bookingType").value,
+          event_date: document.getElementById("eventDate").value,
+          event_time: document.getElementById("eventTime").value,
+        })
+        .then((response) => {
+          console.log("EMAIL SENT ✅", response);
+          alert("Booking request sent successfully🎉!");
+          this.reset();
+        })
+        .catch((error) => {
+          console.error("EMAIL FAILED ❌", error);
+          alert("Failed to send booking. Try again.");
+        });
+    });
+</script>
+
     
 </body>
 </html>

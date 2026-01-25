@@ -41,26 +41,26 @@
 }
 
 .modal-content.wide {
-  max-width: 520px;
+  max-width: 540px;
 }
 
 .close {
   position: absolute;
-  top: 15px;
-  right: 18px;
+  top: 40px;
   font-size: 24px;
   cursor: pointer;
   color: #000000;
+  margin-top: 20px;
 }
 
 h2 {
   color: #000000;
-  margin-bottom: 8px;
+  margin-bottom: 5px;
 }
 
 p {
   color: #000000;
-  margin-bottom: 20px;
+  /* margin-bottom: 10px; */
 }
 
 form {
@@ -1623,6 +1623,8 @@ book
   }
 }
 
-
+.submit-btn:active {
+  background-color: #d6ffe7;
+}
 
 https://x.com/TheIgboWolf/status/2006646651373432952
