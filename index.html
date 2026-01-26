@@ -678,6 +678,24 @@
     <span><i class="fa-solid fa-star"></i> Rated 4.2/5 by 218+ clients</span>
   </div>
 </footer>
+<div id="toast" class="toast"></div>
+<div id="uiOverlay" class="ui-overlay">
+  <div class="ui-box">
+    <div class="ui-icon success" id="uiIcon">
+      <svg viewBox="0 0 52 52">
+        <circle cx="26" cy="26" r="25" fill="none"/>
+        <path fill="none" d="M14 27l7 7 17-17"/>
+      </svg>
+    </div>
+
+    <h2 id="uiTitle">Success</h2>
+    <p id="uiMessage">Message here</p>
+
+    <button class="ui-btn" onclick="closeUI()">OK</button>
+  </div>
+</div>
+
+
 <script>
   // Initialize EmailJS
   emailjs.init("qekG4dIQuBHzOlM9t");
@@ -697,15 +715,24 @@
           event_date: document.getElementById("eventDate").value,
           event_time: document.getElementById("eventTime").value,
         })
-        .then((response) => {
-          console.log("EMAIL SENT ✅", response);
-          alert("Booking request sent successfully🎉!");
-          this.reset();
-        })
-        .catch((error) => {
-          console.error("EMAIL FAILED ❌", error);
-          alert("Failed to send booking. Try again.");
-        });
+        .then(() => {
+  openUI(
+    "success",
+    "Booking Sent 🎉",
+    "Your booking request has been sent successfully."
+  );
+  this.reset();
+})
+.catch(() => {
+  openUI(
+    "error",
+    "Something went wrong",
+    "Failed to send booking. Please try again."
+  );
+});
+
+
+
     });
 </script>
 

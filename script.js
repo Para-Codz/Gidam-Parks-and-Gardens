@@ -275,3 +275,33 @@ document.addEventListener("click", (e) => {
   }
 });
 
+
+
+// email js bk popout
+
+function showToast(message, type = "success") {
+  const toast = document.getElementById("toast");
+
+  toast.textContent = message;
+  toast.className = `toast show ${type}`;
+
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+
+
+function openUI(type, title, message) {
+  const overlay = document.getElementById("uiOverlay");
+  const icon = document.getElementById("uiIcon");
+
+  icon.className = `ui-icon ${type}`;
+  document.getElementById("uiTitle").textContent = title;
+  document.getElementById("uiMessage").textContent = message;
+
+  overlay.classList.add("active");
+}
+
+function closeUI() {
+  document.getElementById("uiOverlay").classList.remove("active");
+}
