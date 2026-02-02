@@ -28,7 +28,7 @@ function startAutoSlide() {
   autoSlideInterval = setInterval(() => {
     currentSlide = (currentSlide + 1) % slides.length;
     showSlide(currentSlide);
-  }, 4000);
+  }, 2000);
 }
 
 // Stop auto-slide
